@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <img src="nikopfp.png" alt="a cute Niko OneShot picture i identify with">
+        <div>
+            <h1>YERI0UGH</h1>
+            <h3>pronounced "YER-ee-oh"</h3>            
+        </div>
+
+    </header>
+    <main>
+        <section class="intro">
+            <h1>Introduction</h1>
+            <p>Hello, welcome to my website! My name is Jacek (aka yeri0ugh) and what I'm working on becoming a programmer. I've always found computers interesting, I think the mental seed was planted by my dad, who works in the IT field, and by my older brother, who was always interested in the physical parts of a computer and who later became a pedophile.
+            </p>
+            <p>I'm currently a second-year high school student in a software development program.</p>
+        </section>
+        <section class="skills">
+            <h2>I have at least basic experience with:</h2>
+            <ul class="abilities">
+                <li>HTML5</li>
+                <li>CSS</li>
+                <li>JS</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>SQL/MySQL</li>
+                <li>English (B2)</li>
+                <li>Photoshop</li>
+                <li>Inkscape</li>
+            </ul>
+        </section>
+        <section class="life">
+            <h1>More life stuff</h1>
+            <p>I'm currently 15 years old, which means I'm legally required to know what "skibidi toilet" is. I have a dog named Opal and two brothers. Outside of programming I also enjoy listening to music, i mostly listen to indie rock, alt rock and polish hip-hop, although my music taste is definitely not limited to those genres. I'm <i>really</i> passionate about yerba mate, my current favorites are Canarias Te Verde y Jengibre or Sara Suave. My fav animals are capybaras, seals and cats. My favorite color is purple. </p>
+        </section>
+    </main>
+    <footer>
+        <div class="footer1">
+            <div>
+                <p>i kinda wish i had anything to put in my footer TwT.</p>
+            </div>
+            <div>
+                <p>here are some links:</p>
+                <ul class="links">
+                    <li><a href="https://steamcommunity.com/id/yeri0ugh/">My Steam account (pls gift)</a></li>
+                    <li><a href="https://open.spotify.com/user/6qm03bgfje5jvszlapsqiwcla    ">My Spotify account</a></li>
+                    <li><a href="https://www.tumblr.com/blog/yeri0ugh">My Tumblr account</a></li>
+                </ul>
+            </div>            
+        </div>
+
+        <p>&copy 2137, Powered by yerba mate and questionable life decisions.</p>
+        <p>hover <span style="color: var(--accent-purple); font-style: italic;" class="this">this</span>  for support info</p>
+
+        <div class="contactInfo">
+            <p>go fuck yourself</p>
+        </div>
+        
+    </footer>
+    <script>
+        function random(){
+            let minInt = -0.5;
+            let maxInt = 0.5;
+            let rand = Math.floor(Math.random() * (maxInt - minInt + 1) + minInt);
+            return rand;
+        }
+        window.addEventListener("load",() =>{
+            document.querySelector("header").style.transform = `rotate(${random()}deg)`
+            document.querySelector("main").style.transform = `rotate(${random()}deg)`;
+
+        })
+
+    </script>
+</body>
+</html>
