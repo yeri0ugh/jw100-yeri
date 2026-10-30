@@ -28,6 +28,21 @@
         height: auto;
         margin: 50px;
     }
+    #smallList1{
+        display: none;
+    }
+    #smallList2{
+        display: none;
+    }
+    #bigList{
+        display: block;
+        padding-left: 20px;
+    }
+}
+@media screen and (min-width:800px) {
+    #bigList{
+        display: none;
+    }
 }
 body{
     background: var(--bg-main);
@@ -65,6 +80,30 @@ header h3{
     font-size: 30px;
     padding: 10px 0;
 }
+
+nav ul{
+    display: flex;
+}
+
+nav ul li{
+    background-color: var(--bg-main);
+    width: 200px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    list-style: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    &:hover{
+        scale: 1.05;
+        background-color: var(--bg-secondary);
+        transition: 0.2s;
+    }
+}
+
 main{
     margin: 10px;
     padding: 10px 5px;
@@ -95,17 +134,32 @@ section h2{
     font-weight: 800;    
     padding: 10px 0;
 }
-.abilities{
+.abilities:first-of-type{
     list-style:square;
     padding: 10px 10px;
+}
+
+.abilities{
+    list-style:square;
+    padding: 10px 100px;
+    width: 250px;
 }
 .abilities li{
     padding: 5px 5px;
     font-size:  25px;
-        transition: 0.2s ease;
+    transition: 0.2s ease;
+    display: flex;
+    align-items: center;
+    list-style: square;
+}
+.abilities li img{
+    height: 25px;
+    width: 25px;
+    margin: 5px;
 }
 .abilities li:hover{
-    transform: translate(50px) scale(1.05);
+    transform:scale(1.05);
+    padding-left: 25px;
     transition: 0.2s ease;
 }
 footer{
